@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Your Hotel</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main>
+    <div class="container">
+      <form action="book.php" method="POST">
+        <h2>Book Your Stay</h2><br>
+
+        <!-- Hotel Dropdown -->
+        <label for="hotel">Select Hotel:</label>
+        <select id="hotel" name="hotel" required>
+          <option value="" disabled selected>Select a hotel</option>
+          <option value="The Plaza Hotel">The Plaza Hotel - New York City, USA</option>
+          <option value="Ritz Paris">Ritz Paris - Paris, France</option>
+          <option value="The Peninsula">The Peninsula - Hong Kong</option>
+          <option value="Atlantis The Palm">Atlantis The Palm - Dubai, UAE</option>
+          <option value="The Ritz-Carlton">The Ritz-Carlton - Tokyo, Japan</option>
+          <option value="Marina Bay Sands">Marina Bay Sands - Singapore</option>
+        </select>
+
+        <label for="check-in">Check-in Date:</label>
+        <input type="date" id="check-in" name="check-in" required>
+
+        <label for="check-out">Check-out Date:</label>
+        <input type="date" id="check-out" name="check-out" required>
+
+        <label for="guests">Number of Guests:</label>
+        <input type="number" id="guests" name="guests" min="1" required>
+
+        <label for="room-type">Room Type:</label>
+        <select id="room-type" name="room-type" required>
+          <option value="standard">Standard</option>
+          <option value="deluxe">Deluxe</option>
+          <option value="suite">Suite</option>
+        </select>
+
+        <label for="special-requests">Special Requests:</label>
+        <textarea id="special-requests" name="special-requests" rows="4"></textarea>
+
+        <button type="submit">Book Now</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
